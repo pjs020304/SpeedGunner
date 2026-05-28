@@ -1,0 +1,48 @@
+# ==========================================
+# Unreal Engine 공식 및 개발 환경 권장 .gitignore
+# ==========================================
+
+# 1. 빌드 결과물 및 임시 파일 (Performance & Storage)
+# --------------------------------------------------
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# 빌드 자동화 시스템(UAT) 및 쿠킹 결과물 제외
+/Script/
+[ProjectName]/Binaries/
+[ProjectName]/Intermediate/
+
+# 2. 개인 설정 및 IDE 캐시 (Maintainability)
+# --------------------------------------------------
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# VS Code 및 기타 IDE 캐시
+.vscode/
+.idea/
+.clion.impl/
+
+# 3. 플러그인 빌드 결과물 및 임시 파일
+# --------------------------------------------------
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# 4. 소스 제어 및 OS 임시 파일
+# --------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# 5. 대용량 소스 데이터 및 백업 (선택 사항)
+# --------------------------------------------------
+# 소스 아트(PSD, FBX 등)를 프로젝트 내부에 관리하는 경우 제외 처리
+# _SourceArt/
+# *.log
